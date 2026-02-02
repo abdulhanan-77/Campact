@@ -1,0 +1,39 @@
+# Camp Impact — root .gitignore
+# Keep .env out of version control; .env.example is committed (do not ignore it).
+
+# Environment: never commit real credentials
+.env
+.env.local
+.env.*.local
+
+# Do NOT ignore .env.example (it has variable names only, no real values)
+# !.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Backend / FastAPI
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs / misc
+*.log
+*.pem
+
+agent-os/

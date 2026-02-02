@@ -1,0 +1,9 @@
+{
+  "query_templates": [
+    "Christian church {city} Florida",
+    "Christian school {city} Florida",
+    "Baptist church {city} Florida",
+    "Christian academy {city} Florida",
+    "nondenominational church {city} Florida"
+  ]
+}

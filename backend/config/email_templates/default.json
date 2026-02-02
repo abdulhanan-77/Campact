@@ -1,0 +1,14 @@
+{
+  "campaign_name": "Camp_Impact_HOT",
+  "segment_type": "HOT",
+  "subject_lines": ["Quick question about {{first_name}}", "{{personalization_angle}}"],
+  "email_steps": [
+    {
+      "step_number": 1,
+      "delay_days": 0,
+      "subject": "Quick question about {{first_name}}",
+      "body": "Hi {{first_name}},\n\n{{personalization_angle}}\n\nWould your church consider a retreat partnership?\n\nBest,\nCamp Impact"
+    }
+  ],
+  "allowed_variables": ["first_name", "personalization_angle", "company_name"]
+}
